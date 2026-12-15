@@ -823,14 +823,14 @@ export default function AmiraLearningCaseStudyPage() {
             <div className="case-cta-editorial-rule" aria-hidden />
             <div className="case-cta-editorial-row">
               <p className="case-cta-editorial-body">
-                View more selected work or explore the HBCUgo streaming case study.
+                View more selected work or explore the HBCU GO streaming case study.
               </p>
               <div className="case-cta-editorial-actions">
                 <Link href="/product" className="case-cta-editorial-button">
                   View More Work
                 </Link>
                 <Link href="/work/hbcugo" className="case-cta-editorial-link-secondary">
-                  Next: HBCUgo →
+                  Next: HBCU GO →
                 </Link>
               </div>
             </div>

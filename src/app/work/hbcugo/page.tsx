@@ -6,9 +6,9 @@ import { ExecutiveSummary } from "@/app/ExecutiveSummary";
 import styles from "../../page.module.css";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "HBCUgo",
+  title: "HBCU GO",
   description:
-    "A case study exploring CTV strategy, live streaming UX, and digital presentation for HBCU sports and culture.",
+    "Building a culturally connected streaming ecosystem for HBCU sports and entertainment.",
   path: "/work/hbcugo",
 });
 
@@ -20,7 +20,7 @@ const challengeCards = [
     title: "Event Discovery",
     image: "/images/Selected%20Works/HBCUgo/EventDiscovery.webp",
     body:
-      "Helping audiences quickly understand what’s live, what’s upcoming, and what matters most.",
+      "Helping audiences quickly understand what’s live, what’s upcoming, and what matters most, so discovery and navigation stay relevant.",
   },
   {
     title: "CTV Navigation",
@@ -51,7 +51,7 @@ const approachPillars = [
   {
     title: "Sponsor Visibility",
     body:
-      "Digital surfaces that support brand partners without disrupting the viewer experience.",
+      "Digital surfaces that support brand partners without disrupting the viewer experience, giving sponsorship a place in the product.",
   },
 ];
 
@@ -146,10 +146,9 @@ const visualLanguageStills = [
 ] as const;
 
 const outcomeBullets = [
-  "Clearer streaming product narrative",
-  "Stronger live-event experience structure",
-  "More premium platform presentation",
-  "Better alignment between content, audience, and brand partners",
+  "50K → 200K+ monthly active users during platform expansion. This audience range is separate from the 29% year-over-year growth statement.",
+  "Streaming across Roku, Apple TV, Fire TV, web, and mobile",
+  "Product and design function established from the first hire",
 ];
 
 const strategyFramework = [
@@ -224,14 +223,14 @@ export default function HBCUGoCaseStudyPage() {
           <div className="case-hero-pattern" aria-hidden />
           <div className={`${styles.inner} case-hero-content`}>
             <p className="case-hero-eyebrow">
-              HBCUGO.TV / STREAMING CASE STUDY
+              Product Strategy · Design Leadership · Streaming Innovation
             </p>
             <h1 className="case-hero-title display-heading display-heading-xl">
-              HBCUgo
+              HBCU GO
             </h1>
             <p className="case-hero-subtitle">
-              CTV strategy, live streaming UX, and digital presentation for HBCU
-              sports and culture.
+              Building a culturally connected streaming ecosystem for HBCU sports
+              and entertainment.
             </p>
             <Link href="/product" className="case-hero-back">
               Back to Product →
@@ -240,6 +239,35 @@ export default function HBCUGoCaseStudyPage() {
         </section>
 
         <ExecutiveSummary slug="hbcugo" />
+
+        <section
+          className="case-section section-spacing"
+          aria-labelledby="leadership-heading"
+        >
+          <div className={styles.inner}>
+            <p className="case-overview-kicker">Product &amp; Design Leadership</p>
+            <h2 id="leadership-heading" className="display-heading display-heading-xl">
+              Connecting vision to execution.
+            </h2>
+            <p className="case-section-lead">
+              As the first product and design hire, my responsibility extended beyond
+              the interface. I aligned business objectives, audience needs, and
+              cross-functional teams around a shared product vision, establishing a
+              foundation for scalable streaming experiences.
+            </p>
+            <figure className="case-artifact">
+              <img
+                src="/images/Selected%20Works/HBCUgo/stakeholderalignment.webp"
+                alt="Stakeholder alignment diagram connecting Design, Engineering, Executives, and Content around the HBCU GO app"
+                width={5661}
+                height={3240}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>HBCU GO — Stakeholder Alignment Framework, 2022–2024.</figcaption>
+            </figure>
+          </div>
+        </section>
 
         <section
           className="case-section case-page-overview-band section-spacing"
@@ -271,6 +299,12 @@ export default function HBCUGoCaseStudyPage() {
             <div className="case-overview-strategy-only">
               <h3 className="case-overview-subheading">Strategy</h3>
               <div className="case-overview-prose">
+                <p>
+                  As the first product and design hire, I helped shape the
+                  platform&apos;s product vision, audience engagement strategy,
+                  cross-platform experiences, and creative direction, connecting
+                  business objectives with the needs of an underserved audience.
+                </p>
                 <p>
                   Build an ecosystem connecting live sports, culture, alumni, and
                   community.
@@ -304,10 +338,25 @@ export default function HBCUGoCaseStudyPage() {
               Audience Engagement Strategy
             </h2>
             <p className="case-hbcugo-engagement-lead">
-              HBCUgo was designed to become the digital home for HBCU sports, culture,
+              HBCU GO was designed to become the digital home for HBCU sports, culture,
               and community—creating a unified viewing experience across streaming
               platforms while increasing audience engagement and content discovery.
             </p>
+            <figure className="case-artifact">
+              <img
+                src="/images/Selected%20Works/HBCUgo/competitiveanalysis.webp"
+                alt="Bar chart of HBCU GO design-practice maturity before acquisition and after the transition"
+                width={5661}
+                height={3240}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                HBCU GO — Design-practice maturity before acquisition and after the
+                transition. The chart compares standards, systems, rituals, alignment,
+                and scalability. It is not a competitive landscape or an audience metric.
+              </figcaption>
+            </figure>
 
             {engagementArchitectureBlocks.map((block) => (
               <article key={block.title} className="case-hbcugo-engagement-block">
@@ -339,7 +388,9 @@ export default function HBCUGoCaseStudyPage() {
                 Multi-Platform Experience
               </h3>
               <p className="case-hbcugo-engagement-block-body">
-                Building the digital home for HBCU culture.
+                Building the digital home for HBCU culture. Distribution across
+                connected television, web, and mobile widened where audiences could
+                enter the experience.
               </p>
               <figure className="case-hbcugo-engagement-figure">
                 <img
@@ -374,8 +425,33 @@ export default function HBCUGoCaseStudyPage() {
             <p className="case-section-lead case-section-lead--muted">
               Sports and streaming experiences require clear event hierarchy, intuitive
               navigation, strong content presentation, and engagement systems that
-              support audiences before, during, and after the game.
+              support audiences before, during, and after the game. Live engagement
+              was meant to give the broadcast value beyond passive viewing.
             </p>
+            <p className="case-overview-kicker">Experience Architecture</p>
+            <h3 className="display-heading display-heading-md">Designing beyond the player.</h3>
+            <p className="case-section-lead">
+              The streaming experience was structured around three foundational
+              pillars: intuitive navigation, contextual fan engagement, and organized
+              content discovery. Together, these principles established a scalable
+              framework for connecting audiences with live sports, entertainment, and
+              HBCU culture.
+            </p>
+            <figure className="case-artifact" id="experience-architecture">
+              <img
+                src="/images/Selected%20Works/HBCUgo/experienceframework.webp"
+                alt="Early HBCU GO desktop exploration annotated with navigation, a game-day panel, and content rails. The frame includes placeholder copy."
+                width={5661}
+                height={4575}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                HBCU GO — Early experience architecture and product exploration.
+                Placeholder labels in the frame were working notes, not shipped
+                interface copy.
+              </figcaption>
+            </figure>
           </div>
 
           <div className={styles.inner}>
@@ -395,7 +471,7 @@ export default function HBCUGoCaseStudyPage() {
                     Most sports platforms are designed to maximize viewing sessions.
                   </p>
                   <p className="case-visual-lang-sticky-text">
-                    HBCUgo needed to build something larger: a digital destination that
+                    HBCU GO needed to build something larger: a digital destination that
                     could deepen cultural connection, increase content discovery, and turn
                     casual viewers into repeat community members.
                   </p>
@@ -425,10 +501,16 @@ export default function HBCUGoCaseStudyPage() {
             </div>
             <blockquote className="case-challenge-quote">
               <p>
-                &ldquo;The Culture Rebuild&trade; transformed HBCUgo into a scalable
+                &ldquo;The Culture Rebuild&trade; transformed HBCU GO into a scalable
                 streaming platform that contributed to 29% YoY growth.&rdquo;
               </p>
             </blockquote>
+            <p className="case-section-lead case-section-lead--muted">
+              The 29% figure is year-over-year growth attributed to The Culture
+              Rebuild. It is separate from the 50K to 200K+ monthly active user range
+              in the impact section. Both remain here for confirmation of what they
+              measure, the period each covers, and the documentation behind them.
+            </p>
           </div>
         </section>
 
@@ -508,6 +590,31 @@ export default function HBCUGoCaseStudyPage() {
               discovering a live matchup to navigating content, engaging with moments,
               and returning for future programming.
             </p>
+            <p className="case-overview-kicker">Contextual Engagement</p>
+            <h3 className="display-heading display-heading-md display-heading--light">
+              Keeping fans connected beyond the game.
+            </h3>
+            <p className="case-section-lead case-section-lead--muted">
+              Exploring a continuous fan experience through personalized game
+              reminders, contextual live updates, and post-game results. The objective
+              was to create meaningful opportunities for engagement throughout the
+              sports viewing journey.
+            </p>
+            <figure className="case-artifact" id="contextual-engagement">
+              <img
+                src="/images/Selected%20Works/HBCUgo/contextualfanengagement.webp"
+                alt="Phone concept for HBCU GO game-day reminders, a live score, and a play update. The screen includes FPO placeholders."
+                width={5661}
+                height={3240}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                HBCU GO — Contextual fan engagement concepts. FPO marks in the frame
+                are placeholders. These explorations are not presented as shipped
+                features.
+              </figcaption>
+            </figure>
             <ol className="case-journey" aria-label="Audience journey">
               {journeySteps.map((step, i) => (
                 <li key={step.title} className="case-journey-step">
@@ -589,7 +696,9 @@ export default function HBCUGoCaseStudyPage() {
             <p className="case-section-lead">
               The visual direction should feel cinematic, energetic, and culturally
               connected — using bold imagery, strong contrast, and interface systems
-              that can scale across web, mobile, and connected TV.
+              that can scale across web, mobile, and connected TV. University-specific
+              schedules strengthened cultural affinity, and shared experience
+              standards kept the product consistent as it scaled.
             </p>
             <div className="case-visual-lang-layout">
               <aside
@@ -633,16 +742,18 @@ export default function HBCUGoCaseStudyPage() {
           aria-labelledby="outcome-heading"
         >
           <div className={styles.inner}>
+            <p className="case-overview-kicker">Product &amp; Business Impact</p>
             <h2
               id="outcome-heading"
               className="display-heading display-heading-xl"
             >
-              Positioned for audience growth and platform clarity.
+              Designing for growth.
             </h2>
             <p className="case-section-lead">
-              The work helped frame HBCUgo as more than a streaming destination —
-              positioning it as a cultural sports platform designed for live moments, fan
-              connection, and scalable digital presentation.
+              Audience growth during platform expansion was an organizational
+              outcome of the broader product and creative work. The product and
+              design function was built from the ground up, with streaming
+              distribution across connected television, web, and mobile.
             </p>
             <ul className="case-outcome-list">
               {outcomeBullets.map((item) => (

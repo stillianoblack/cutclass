@@ -17,7 +17,7 @@ export const metadata: Metadata = buildPageMetadata({
 const selectedExperience = [
   {
     org: "HBCU GO",
-    role: "Head of Product & Design",
+    role: "Head of Product, Design & Content",
   },
   {
     org: "Genius Sports",

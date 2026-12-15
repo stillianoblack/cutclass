@@ -172,7 +172,7 @@ export const practiceTeasers: PracticeTeaser[] = [
   },
   {
     id: "hbcugo",
-    title: "HBCU Go",
+    title: "HBCU GO",
     headline:
       "Aligning executive vision, platform strategy, audience growth, and delivery across a streaming ecosystem.",
     description:

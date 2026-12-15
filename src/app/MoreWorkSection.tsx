@@ -134,10 +134,16 @@ export function MoreWorkSection() {
     }
 
     updateScrollState();
+    const frame = requestAnimationFrame(() => updateScrollState());
+    const resizeObserver = new ResizeObserver(() => updateScrollState());
+    resizeObserver.observe(track);
+    Array.from(track.children).forEach((child) => resizeObserver.observe(child));
     track.addEventListener("scroll", updateScrollState, { passive: true });
     window.addEventListener("resize", updateScrollState);
 
     return () => {
+      cancelAnimationFrame(frame);
+      resizeObserver.disconnect();
       track.removeEventListener("scroll", updateScrollState);
       window.removeEventListener("resize", updateScrollState);
     };

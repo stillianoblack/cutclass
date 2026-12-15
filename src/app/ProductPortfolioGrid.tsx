@@ -25,7 +25,7 @@ export const productPortfolioSlugs = [
 
 const productCategories: Record<string, string> = {
   "genius-sports": "Principal Product Designer",
-  hbcugo: "Head of Product & Design",
+  hbcugo: "Head of Product, Design & Content",
   "caidens-courage": "Director, Creative Technology",
   "local-now": "Product Design Lead",
   "amira-learning": "Interactive Creative Director",

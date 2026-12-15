@@ -10,7 +10,7 @@ const POSTER = "/videos/HBCUgo/hbcugo_basketball_clip_02_poster.jpg";
 export function HbcuBasketballHero() {
   const mediaRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [reduce, setReduce] = useState(true);
+  const [reduce, setReduce] = useState(false);
 
   useEffect(() => {
     const query = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -23,7 +23,11 @@ export function HbcuBasketballHero() {
   useEffect(() => {
     const media = mediaRef.current;
     const video = videoRef.current;
-    if (!media || !video || reduce) return;
+    if (!media || !video) return;
+    if (reduce) {
+      video.pause();
+      return;
+    }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -38,24 +42,22 @@ export function HbcuBasketballHero() {
 
   return (
     <Link href="/work/hbcugo" className={homeStyles.foxCard}>
-      <p className={homeStyles.workCategory}>Head of Product &amp; Design</p>
-      <h2 className={homeStyles.visualProjectTitle}>HBCU GO Basketball</h2>
+      <p className={homeStyles.workCategory}>Head of Product, Design &amp; Content</p>
+      <h2 className={homeStyles.visualProjectTitle}>HBCU GO</h2>
       <div ref={mediaRef} className={homeStyles.foxCardMedia}>
         <img src={POSTER} alt="" width={960} height={540} />
-        {reduce ? null : (
-          <video
-            ref={videoRef}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster={POSTER}
-            aria-label="HBCU GO basketball broadcast animation"
-          >
-            <source src={VIDEO} type="video/mp4" />
-          </video>
-        )}
+        <video
+          ref={videoRef}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster={POSTER}
+          aria-label="HBCU GO basketball broadcast animation"
+        >
+          <source src={VIDEO} type="video/mp4" />
+        </video>
       </div>
     </Link>
   );

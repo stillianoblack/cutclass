@@ -61,7 +61,7 @@ export const homeOnlyWorkProjects: FeaturedWorkProject[] = [
 export const homeSelectedWork: HomeSelectedWorkItem[] = [
   {
     title: "HBCU GO",
-    category: "Head of Product & Design",
+    category: "Head of Product, Design & Content",
     image: "/images/Portfolio%20Cards/HBCUgo/HBCUgo_grid_stilliano.webp",
     href: "/work/hbcugo",
     imageAlt: "HBCU GO streaming platform",

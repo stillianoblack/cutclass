@@ -43,7 +43,7 @@ export default function Home() {
   const visibleSocialLinks = homeSocialLinks.filter((link) => link.href !== "#");
 
   const selectedExperience = [
-    { org: "HBCU GO", role: "Head of Product & Design" },
+    { org: "HBCU GO", role: "Head of Product, Design & Content" },
     { org: "Genius Sports", role: "Principal Product Designer" },
     { org: "Amira Learning", role: "Interactive Creative Director" },
     { org: "Montage", role: "Head of Product & Design" },
@@ -122,7 +122,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className={homeStyles.foxHome} aria-label="HBCU GO Basketball">
+        <section className={homeStyles.foxHome} aria-label="HBCU GO">
           <div className={styles.inner}>
             <HbcuBasketballHero />
           </div>

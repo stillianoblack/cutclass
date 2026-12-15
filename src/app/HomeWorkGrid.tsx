@@ -12,7 +12,7 @@ import styles from "./work-showcase.module.css";
 import homeStyles from "./home-editorial.module.css";
 
 const homeCategories: Record<string, string> = {
-  hbcugo: "Head of Product & Design",
+  hbcugo: "Head of Product, Design & Content",
   "local-now": "Product Design Lead",
   "caidens-courage": "Director, Creative Technology",
   montagecms: "Head of Product & Design",
