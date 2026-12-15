@@ -622,6 +622,16 @@ export default function CaidensCourageCaseStudyPage() {
                 loading="lazy"
                 decoding="async"
               />
+              <img
+                src="/images/Selected%20Works/caidencourage/images/Device%20Mockups/websample_landing.webp"
+                srcSet="/images/Selected%20Works/caidencourage/images/Device%20Mockups/websample_landing.webp 2416w"
+                sizes="(min-width: 1344px) 1216px, calc(100vw - 32px)"
+                alt="Caiden's Courage website in a browser window, open to the landing page."
+                width={2416}
+                height={3186}
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </div>
         </section>
@@ -641,20 +651,24 @@ export default function CaidensCourageCaseStudyPage() {
             </div>
             <div className={visual.sketchGrid}>
               <img
-                src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/Hero/caiden_sketches.webp"
-                alt="Caiden character turnaround: front, three-quarter, profile, and head studies."
-                width={1728}
-                height={1117}
+                src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/sketches/Courage_Caiden.webp"
+                alt="Caiden character sketches and turnaround, with oversized courage lettering."
+                width={4048}
+                height={2276}
+                loading="lazy"
+                decoding="async"
               />
               <img
-                src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/Hero/caiden_sketches_1.webp"
-                alt="Storyboard page of Caiden with B-4, including close-ups of his face and the back of his head."
-                width={2732}
-                height={2048}
+                src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/sketches/curiosity_Miranda.webp"
+                alt="Miranda character sketches and turnaround, with oversized curiosity lettering."
+                width={4048}
+                height={2276}
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <p className={visual.note}>
-              Original storyboards, character studies, and visual development.
+              Original character sketches, turnaround studies, and visual development.
             </p>
           </div>
         </section>
