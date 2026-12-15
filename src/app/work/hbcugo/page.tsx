@@ -147,6 +147,7 @@ const visualLanguageStills = [
 
 const outcomeBullets = [
   "50K → 200K+ monthly active users during platform expansion. This audience range is separate from the 29% year-over-year growth statement.",
+  "30+ cross-functional collaborators across product, design, engineering, content, and broadcast",
   "Streaming across Roku, Apple TV, Fire TV, web, and mobile",
   "Product and design function established from the first hire",
 ];
@@ -508,8 +509,7 @@ export default function HBCUGoCaseStudyPage() {
             <p className="case-section-lead case-section-lead--muted">
               The 29% figure is year-over-year growth attributed to The Culture
               Rebuild. It is separate from the 50K to 200K+ monthly active user range
-              in the impact section. Both remain here for confirmation of what they
-              measure, the period each covers, and the documentation behind them.
+              in the impact section.
             </p>
           </div>
         </section>
