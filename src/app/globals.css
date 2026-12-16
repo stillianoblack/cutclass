@@ -1144,6 +1144,10 @@ video.case-hero-media {
   .case-overview-strategy-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+
+  .case-overview-strategy-grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .case-strategy-brief {
@@ -7905,4 +7909,310 @@ video {
   -webkit-user-drag: none;
   -webkit-touch-callout: none;
   user-select: none;
+}
+
+.case-audience-title {
+  margin: 0 0 0.85rem;
+  color: var(--text);
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+}
+
+.case-audience-orbit {
+  position: relative;
+  height: 29rem;
+  margin: 2.2rem 0 2rem;
+}
+
+.case-audience-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.case-audience-lines line {
+  stroke: rgba(50, 85, 150, 0.55);
+  stroke-width: 1;
+}
+
+.case-audience-orbit ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-audience-hub {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  z-index: 1;
+  width: min(12.5rem, 20%);
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  filter: none;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+  clip-path: none;
+}
+
+.case-audience-node {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  gap: 0.35rem;
+  width: 20%;
+}
+
+.case-audience-node strong {
+  color: #141413;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.case-audience-node span {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.case-audience-node[data-id="students"] {
+  top: 0;
+  left: 50%;
+  width: min(18rem, 34%);
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.case-audience-node[data-id="alumni"],
+.case-audience-node[data-id="advertisers"] {
+  left: 6%;
+  padding-right: 0.85rem;
+  text-align: right;
+}
+
+.case-audience-node[data-id="alumni"] {
+  top: 20%;
+}
+
+.case-audience-node[data-id="advertisers"] {
+  top: 58%;
+}
+
+.case-audience-node[data-id="fans"],
+.case-audience-node[data-id="distribution"] {
+  right: 6%;
+  padding-left: 0.85rem;
+  text-align: left;
+}
+
+.case-audience-node[data-id="fans"] {
+  top: 20%;
+}
+
+.case-audience-node[data-id="distribution"] {
+  top: 58%;
+}
+
+@media (max-width: 900px) {
+  .case-audience-orbit {
+    display: grid;
+    justify-items: center;
+    height: auto;
+    margin-top: 2.25rem;
+  }
+
+  .case-audience-lines {
+    display: none;
+  }
+
+  .case-audience-hub {
+    position: static;
+    width: 11rem;
+    margin-bottom: 1rem;
+    border-radius: 0;
+    transform: none;
+  }
+
+  .case-audience-orbit ul {
+    display: grid;
+    width: min(100%, 26rem);
+  }
+
+  .case-audience-node,
+  .case-audience-node[data-id="students"],
+  .case-audience-node[data-id="alumni"],
+  .case-audience-node[data-id="fans"],
+  .case-audience-node[data-id="advertisers"],
+  .case-audience-node[data-id="distribution"] {
+    position: static;
+    width: auto;
+    padding: 1rem 0 1rem 1.15rem;
+    border-left: 1px solid rgba(50, 85, 150, 0.45);
+    text-align: left;
+    transform: none;
+  }
+}
+
+.ffa-position {
+  margin: clamp(2.5rem, 5vw, 3.5rem) 0;
+}
+
+.ffa-position .display-heading {
+  margin: 0 0 0.75rem;
+}
+
+.ffa-position img {
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.ffa-offer h3,
+.ffa-stage h3 {
+  margin: 0;
+  color: #141413;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.ffa-offer p,
+.ffa-stage p {
+  margin: 0.4rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.ffa-offers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 1.75rem);
+  margin-top: 1.75rem;
+}
+
+.ffa-offer {
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.ffa-offer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  align-self: start;
+  aspect-ratio: 1728 / 1117;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ffa-offer h3 {
+  margin-top: 0.15rem;
+}
+
+.ffa-role {
+  margin: 0;
+  color: rgba(20, 20, 19, 0.42);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ffa-road {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ffa-stage {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 1.15rem 1.25rem 0 0;
+  border-top: 1px solid rgba(50, 85, 150, 0.45);
+}
+
+.ffa-stage::before {
+  content: "";
+  position: absolute;
+  top: -4.5px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border: 1px solid #325596;
+  border-radius: 50%;
+  background: #fafaf8;
+}
+
+.ffa-stage-current {
+  border-top-color: #141413;
+}
+
+.ffa-stage-current::before {
+  background: #325596;
+}
+
+.ffa-index {
+  margin: 0;
+  color: rgba(20, 20, 19, 0.42);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.ffa-stage .ffa-status {
+  margin-top: 0.7rem;
+  color: #325596;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ffa-offer .ffa-role {
+  margin: 0.15rem 0 0;
+  color: #141413;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+@media (max-width: 800px) {
+  .ffa-offers,
+  .ffa-road {
+    grid-template-columns: 1fr;
+  }
+
+  .ffa-road {
+    margin-left: 0.35rem;
+    border-left: 1px solid rgba(50, 85, 150, 0.45);
+  }
+
+  .ffa-stage,
+  .ffa-stage-current {
+    border-top: 0;
+    padding: 0 0 1.5rem 1.15rem;
+  }
+
+  .ffa-stage::before,
+  .ffa-stage-current::before {
+    top: 0.35rem;
+    left: -4.5px;
+  }
 }

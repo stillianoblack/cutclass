@@ -155,10 +155,6 @@ const outcomeBullets = [
 
 const strategyFramework = [
   {
-    label: "Audience",
-    items: ["Sports Fans", "Alumni", "Students", "Culture Enthusiasts"],
-  },
-  {
     label: "Platforms",
     items: ["Roku", "Apple TV", "Fire TV", "Mobile", "Web"],
   },
@@ -206,6 +202,81 @@ const platformLifeVideos = [
     title: "HBCUgo promotional asset — platform discovery",
   },
 ] as const;
+
+const AUDIENCE_SEGMENTS = [
+  {
+    id: "students",
+    title: "Students",
+    body: "Campus culture and representation.",
+  },
+  {
+    id: "alumni",
+    title: "Alumni",
+    body: "Community, connection and institutional pride.",
+  },
+  {
+    id: "fans",
+    title: "Sports Fans",
+    body: "Live sports and original entertainment.",
+  },
+  {
+    id: "advertisers",
+    title: "Advertisers",
+    body: "Culturally relevant advertising and sponsorship opportunities.",
+  },
+  {
+    id: "distribution",
+    title: "Distribution Partners",
+    body: "Differentiated programming and expanded audience reach.",
+  },
+] as const;
+
+const AUDIENCE_SPOKES = [
+  { id: "students", x1: 50, y1: 31, x2: 50, y2: 13 },
+  { id: "alumni", x1: 39, y1: 38, x2: 30, y2: 30 },
+  { id: "fans", x1: 61, y1: 38, x2: 70, y2: 30 },
+  { id: "advertisers", x1: 39, y1: 58, x2: 30, y2: 66 },
+  { id: "distribution", x1: 61, y1: 58, x2: 70, y2: 66 },
+] as const;
+
+function AudienceOrbit() {
+  return (
+    <figure className="case-audience-orbit" aria-label="HBCU GO audience ecosystem">
+      <svg
+        className="case-audience-lines"
+        viewBox="0 0 100 100"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        {AUDIENCE_SPOKES.map((spoke) => (
+          <line
+            key={spoke.id}
+            x1={spoke.x1}
+            y1={spoke.y1}
+            x2={spoke.x2}
+            y2={spoke.y2}
+            vectorEffect="non-scaling-stroke"
+          />
+        ))}
+      </svg>
+      <img
+        className="case-audience-hub"
+        src="/images/hbcu-go/hbcugo-logo.png"
+        alt="HBCU GO"
+        width={966}
+        height={658}
+      />
+      <ul>
+        {AUDIENCE_SEGMENTS.map((segment) => (
+          <li key={segment.id} className="case-audience-node" data-id={segment.id}>
+            <strong>{segment.title}</strong>
+            <span>{segment.body}</span>
+          </li>
+        ))}
+      </ul>
+    </figure>
+  );
+}
 
 export default function HBCUGoCaseStudyPage() {
   return (
@@ -339,14 +410,17 @@ export default function HBCUGoCaseStudyPage() {
               </video>
             </div>
             <div className="case-overview-strategy-only">
-              <h3 className="case-overview-subheading">Strategy</h3>
-              <div className="case-overview-prose">
-                <p>
-                  Build an ecosystem connecting live sports, culture, alumni, and
-                  community.
-                </p>
-              </div>
-              <div className="case-overview-strategy-grid">
+              <p className="case-overview-kicker">Audience Expansion Strategy</p>
+              <h3 className="case-audience-title">Beyond the campus.</h3>
+              <p className="case-section-lead">
+                Expanding HBCU GO into a connected sports, culture and entertainment
+                platform.
+              </p>
+              <AudienceOrbit />
+              <h3 className="case-overview-subheading case-overview-kicker--spaced">
+                Strategy
+              </h3>
+              <div className="case-overview-strategy-grid case-overview-strategy-grid--three">
                 {strategyFramework.map((group) => (
                   <div key={group.label} className="case-overview-strategy-group">
                     <p className="case-overview-kicker">{group.label}</p>

@@ -832,6 +832,25 @@ export default function CaidensCourageCaseStudyPage() {
                 tools into one experience that could evolve with the people using it.
               </p>
             </div>
+            <div className="ffa-position">
+              <p className="case-caiden-overview-kicker">Competitive Positioning</p>
+              <h3 className="display-heading display-heading-md">
+                Where storytelling meets learning.
+              </h3>
+              <p className="case-caiden-overview-strategy-text">
+                An original story world connecting publishing, interactive technology and
+                social-emotional learning.
+              </p>
+              <img
+                className={visual.nativeImage}
+                src="/images/Selected%20Works/caidencourage/images/B-4%20units_Interaction/focusflame_diagram.webp"
+                alt="Focus Flame Academy diagram connecting storytelling, technology, and education."
+                width={2400}
+                height={1350}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
             <div className="case-caiden-transformation-grid" role="list">
               {transformationLoopCards.map((card) => (
                 <figure
@@ -1156,6 +1175,56 @@ export default function CaidensCourageCaseStudyPage() {
                   </figure>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="case-section section-spacing" aria-labelledby="ffa-commercial-heading">
+          <div className={styles.inner}>
+            <p className="case-overview-kicker">Commercial Strategy</p>
+            <h2 id="ffa-commercial-heading" className="display-heading display-heading-md">
+              From individual adoption to institutional scale.
+            </h2>
+            <div className="ffa-offers">
+              <article className="ffa-offer">
+                <img
+                  src="/images/Portfolio%20Cards/Caidenscourage/CaidenBook.webp"
+                  alt="An open Caiden's Courage graphic novel beside the published book."
+                  width={5680}
+                  height={3420}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h3>Family</h3>
+                <p className="ffa-role">Consumer adoption</p>
+                <p>Graphic novels, companion workbooks and interactive learning experiences.</p>
+              </article>
+              <article className="ffa-offer">
+                <img
+                  src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/B_4_interact_in_action.webp"
+                  alt="Facilitator view of the B-4 guide, with camp progress, mission launch, and explorer status."
+                  width={1728}
+                  height={1117}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h3>Classroom</h3>
+                <p className="ffa-role">Educator adoption</p>
+                <p>Structured curriculum, facilitator tools, assessments and classroom progress.</p>
+              </article>
+              <article className="ffa-offer">
+                <img
+                  src="/images/Selected%20Works/caidencourage/images/Marketing_Branding/B_4_interact_in_action_1.webp"
+                  alt="Program insights with the explorer roster, baseline completion, and academy reporting."
+                  width={1728}
+                  height={1117}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <h3>Institution</h3>
+                <p className="ffa-role">Organizational expansion</p>
+                <p>School licensing, program implementation, onboarding and institutional reporting.</p>
+              </article>
             </div>
           </div>
         </section>
@@ -1706,6 +1775,38 @@ export default function CaidensCourageCaseStudyPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="case-section section-spacing" aria-labelledby="ffa-roadmap-heading">
+          <div className={styles.inner}>
+            <p className="case-overview-kicker">Go-to-Market Strategy</p>
+            <h2 id="ffa-roadmap-heading" className="display-heading display-heading-md">
+              From pilot to platform.
+            </h2>
+            <ol className="ffa-road">
+              <li className="ffa-stage ffa-stage-current" aria-current="step">
+                <p className="ffa-index">01</p>
+                <h3>Pilot Validation</h3>
+                <p>School pilots, teacher feedback and baseline assessments.</p>
+                <p className="ffa-status">Underway</p>
+              </li>
+              <li className="ffa-stage">
+                <p className="ffa-index">02</p>
+                <h3>Educator Adoption</h3>
+                <p>Curriculum delivery, classroom onboarding and facilitator tools.</p>
+              </li>
+              <li className="ffa-stage">
+                <p className="ffa-index">03</p>
+                <h3>Institutional Sales</h3>
+                <p>School partnerships, annual licensing and implementation.</p>
+              </li>
+              <li className="ffa-stage">
+                <p className="ffa-index">04</p>
+                <h3>Market Expansion</h3>
+                <p>School-level expansion, renewals and district opportunities.</p>
+              </li>
+            </ol>
           </div>
         </section>
 
