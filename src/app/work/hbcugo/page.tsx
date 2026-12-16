@@ -146,6 +146,7 @@ const visualLanguageStills = [
 ] as const;
 
 const outcomeBullets = [
+  "$7.5M budget managed across product, design, and vendor partnerships.",
   "50K → 200K+ monthly active users during platform expansion. This audience range is separate from the 29% year-over-year growth statement.",
   "30+ cross-functional collaborators across product, design, engineering, content, and broadcast",
   "Streaming across Roku, Apple TV, Fire TV, web, and mobile",
@@ -243,6 +244,46 @@ export default function HBCUGoCaseStudyPage() {
 
         <section
           className="case-section section-spacing"
+          aria-labelledby="product-strategy-heading"
+        >
+          <div className={styles.inner}>
+            <p className="case-overview-kicker">Product Strategy &amp; Market Expansion</p>
+            <h2
+              id="product-strategy-heading"
+              className="display-heading display-heading-xl"
+            >
+              Building a platform for growth.
+            </h2>
+            <p className="case-section-lead">
+              Led the evolution of HBCUgo&apos;s digital ecosystem, connecting
+              audience needs, live sports programming, product strategy, and
+              streaming distribution across multiple platforms.
+            </p>
+            <dl className="case-strategy-brief">
+              <div>
+                <dt>Audience Expansion</dt>
+                <dd>Reach new audiences through accessible digital experiences.</dd>
+              </div>
+              <div>
+                <dt>Platform Evolution</dt>
+                <dd>
+                  Connect web, mobile, and CTV through a cohesive streaming
+                  ecosystem.
+                </dd>
+              </div>
+              <div>
+                <dt>Business Growth</dt>
+                <dd>
+                  Support audience growth, commercial partnerships, and long-term
+                  platform development.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section
+          className="case-section section-spacing"
           aria-labelledby="leadership-heading"
         >
           <div className={styles.inner}>
@@ -300,12 +341,6 @@ export default function HBCUGoCaseStudyPage() {
             <div className="case-overview-strategy-only">
               <h3 className="case-overview-subheading">Strategy</h3>
               <div className="case-overview-prose">
-                <p>
-                  As the first product and design hire, I helped shape the
-                  platform&apos;s product vision, audience engagement strategy,
-                  cross-platform experiences, and creative direction, connecting
-                  business objectives with the needs of an underserved audience.
-                </p>
                 <p>
                   Build an ecosystem connecting live sports, culture, alumni, and
                   community.

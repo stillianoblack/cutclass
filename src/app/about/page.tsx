@@ -20,6 +20,10 @@ const selectedExperience = [
     role: "Head of Product, Design & Content",
   },
   {
+    org: "Primal Screen",
+    role: "Creative Production, Agency Operations & Budget Management",
+  },
+  {
     org: "Genius Sports",
     role: "Principal Product Designer",
   },
@@ -89,6 +93,32 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className={aboutStyles.section} aria-labelledby="business-leadership-heading">
+          <div className={`${aboutStyles.inner} ${aboutStyles.blockInner}`}>
+            <p className={aboutStyles.kicker}>Product &amp; Business Leadership</p>
+            <h2 id="business-leadership-heading" className={aboutStyles.heading}>
+              Design leadership with business accountability.
+            </h2>
+            <p className={aboutStyles.prose}>
+              My experience brings together product strategy, design leadership,
+              creative technology, and business operations. Across agency and in-house
+              environments, I have managed multimillion-dollar budgets, led
+              multidisciplinary teams, and partnered with stakeholders to develop
+              products and experiences that support business growth.
+            </p>
+            <ul className={aboutStyles.metricList}>
+              <li>
+                <p className={aboutStyles.metricValue}>$7.5M</p>
+                <p className={aboutStyles.metricLabel}>Budget managed at HBCU GO</p>
+              </li>
+              <li>
+                <p className={aboutStyles.metricValue}>$3M</p>
+                <p className={aboutStyles.metricLabel}>Budget managed at Primal Screen</p>
+              </li>
+            </ul>
           </div>
         </section>
 
